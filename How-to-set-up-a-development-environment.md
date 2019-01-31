@@ -1,5 +1,3 @@
-# How to set up a development environment
-
 This is not for the faint of heart, and won't be necessary unless you intend to contribute back to the project.
 
 **When using unattended install helpers, like Chocolatey, you may not have access to all of the necessary installation configuration options. For this it is recommended that you use the installers directly. This applies to both NodeJS and Visual Studio.**
