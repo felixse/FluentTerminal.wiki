@@ -9,4 +9,9 @@ My prompt theme is `Agnoster` (should be available for all mentioned options) an
 Make sure to install and configure a patched `NerdFont` ([Consolas NF](https://github.com/whitecolor/my-nerd-fonts) in my case) to make sure that all symbols are displayed correct.
 
 ## How can I remove the Copyright output when I start a new PowerShell?
-Add `-NoLogo` to the arguments of your PowerShell profile 
+Add `-NoLogo` to the arguments of your PowerShell profile, follow these steps:
+
+1. Open the Settings and navigate to Profiles
+1. Select the profile named "PowerShell" and click **Edit**
+1. In the _Arguments_ input add "-NoLogo"
+1. Click **Save**
