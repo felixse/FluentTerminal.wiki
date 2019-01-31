@@ -8,4 +8,7 @@ I'm using Powershell with the [oh-my-posh](https://github.com/JanDeDobbeleer/oh-
 
 My prompt theme is `Agnoster` (should be available for all mentioned options) and my color theme is [Argonaut](https://github.com/effkay/iTerm-argonaut/).
 
-Make sure to install and configure a patched `NerdFont` ([Consolas NF](https://github.com/whitecolor/my-nerd-fonts) in my case) to make sure that all symbols are displayed correct. 
+Make sure to install and configure a patched `NerdFont` ([Consolas NF](https://github.com/whitecolor/my-nerd-fonts) in my case) to make sure that all symbols are displayed correct.
+
+## How can I remove the Copyright output when I start a new PowerShell?
+Add `-NoLogo` to the arguments of your PowerShell profile 
