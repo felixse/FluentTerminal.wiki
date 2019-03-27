@@ -15,3 +15,6 @@ Add `-NoLogo` to the arguments of your PowerShell profile, follow these steps:
 1. Select the profile named "PowerShell" and click **Edit**
 1. In the _Arguments_ input add "-NoLogo"
 1. Click **Save**
+
+## Why are my environment variables missing?
+Due to the way environment variables are inherited from parent processes, new or edited variables can only be seen after the SystemTray process has been restarted ('Quit' Fluent Terminal in the System Tray)
