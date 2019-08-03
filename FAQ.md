@@ -18,3 +18,6 @@ Add `-NoLogo` to the arguments of your PowerShell profile, follow these steps:
 
 ## Why are my environment variables missing?
 Due to the way environment variables are inherited from parent processes, new or edited variables can only be seen after the SystemTray process has been restarted ('Quit' Fluent Terminal in the System Tray)
+
+## My terminal is empty when connected to a VPN
+Please have a look at [this discussion](https://github.com/felixse/FluentTerminal/issues/460)
