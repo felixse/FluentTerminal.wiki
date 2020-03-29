@@ -1,0 +1,1 @@
+Fluent Terminal does not collect or store any data.
