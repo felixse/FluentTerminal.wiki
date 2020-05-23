@@ -24,10 +24,10 @@ Use --target to specify where the terminal shall be opened. If omitted the confi
 
 ## Settings
 
-`flute.exe settings [--export | --import]`
+`flute.exe settings [--export | --import filename]`
 
 Opens the settings window or brings it into view.
 
-Use --export to export the settings to `%LocalAppData%\Packages\53621FSApps.FluentTerminal_87x1pks76srcp\LocalState\config.json`
+Use --export to export the settings to config.json
 
-Use --import to import settings from `%LocalAppData%\Packages\53621FSApps.FluentTerminal_87x1pks76srcp\LocalState\config.json`
+Use --import filename to import settings from the specified file
