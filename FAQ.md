@@ -21,3 +21,6 @@ Due to the way environment variables are inherited from parent processes, new or
 
 ## My terminal is empty when connected to a VPN
 Please have a look at [this discussion](https://github.com/felixse/FluentTerminal/issues/460)
+
+## True Color is not working
+True color (24bit) is only supported with ConPty enabled
