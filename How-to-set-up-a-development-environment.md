@@ -2,8 +2,8 @@ This is not for the faint of heart, and won't be necessary unless you intend to 
 
 **When using unattended install helpers, like Chocolatey, you may not have access to all of the necessary installation configuration options. For this it is recommended that you use the installers directly. This applies to both NodeJS and Visual Studio.**
 
-- Grab the [latest NodeJS 8.x installer](https://nodejs.org/en/download/), and install ensuring that both NPM and "install into system PATH" are checked during the install process.
-- Grab the [latest Visual Studio Community installer](https://www.visualstudio.com/downloads/) and install (See next section)
+- Grab the [latest NodeJS 8.x installer](https://linkify.me/JupW3ww), and install ensuring that both NPM and "install into system PATH" are checked during the install process.
+- Grab the [latest Visual Studio Community installer](https://linkify.me/D6ZKypH) and install (See next section)
 - [Enable developer mode in Windows 10](https://docs.microsoft.com/en-US/windows/uwp/get-started/enable-your-device-for-development)
 
 ## Installing Visual Studio
