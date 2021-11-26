@@ -2,7 +2,7 @@
 Have a look at this [guide](https://github.com/cmderdev/cmder/wiki/Seamless-FluentTerminal-Integration) in the Cmder wiki.
 
 ## How can I achieve the look of the terminal in the readme?
-I'm using Powershell with the [oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) module to theme the prompt. You can also try [oh-my-fish](https://github.com/oh-my-fish/oh-my-fish) for the fish shell or [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh) for zsh.
+I'm using Powershell with the [oh-my-posh](https://linkify.me/gkhMbA8) module to theme the prompt. You can also try [oh-my-fish](https://github.com/oh-my-fish/oh-my-fish) for the fish shell or [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh) for zsh.
 
 My prompt theme is `Agnoster` (should be available for all mentioned options) and my color theme is [Argonaut](https://github.com/effkay/iTerm-argonaut/).
 
